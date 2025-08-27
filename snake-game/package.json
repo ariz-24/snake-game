@@ -1,0 +1,13 @@
+{
+  "name": "snake-game",
+  "version": "1.0.0",
+  "description": "Classic Snake Game - Control the snake with arrow keys, eat food to grow!",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 3000",
+    "serve": "npx serve ."
+  },
+  "keywords": ["snake", "game", "html5", "javascript", "classic"],
+  "author": "Ariz",
+  "license": "MIT"
+}
